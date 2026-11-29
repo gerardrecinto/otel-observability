@@ -86,6 +86,6 @@ Releases are tagged `v*`. The workflow in `.github/workflows/release.yml` builds
 
 ## Limits
 
-One node, local disk, no authentication, no retention settings, no alert rules, no Kubernetes. The service is synthetic, so the numbers show that the pipeline works and not how a real checkout behaves. For a real deployment you would add sampling, object storage for Mimir, Loki and Tempo, and multi-tenancy.
+One node, local disk, no authentication, no retention settings, no alert rules, no Kubernetes. For a real deployment you would add sampling, object storage for Mimir, Loki and Tempo, and multi-tenancy.
 
 MIT licensed.
